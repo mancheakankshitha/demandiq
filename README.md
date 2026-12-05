@@ -14,8 +14,3 @@ python pipeline.py          # prints your metrics, rewrites outputs/
 streamlit run app.py        # works immediately: outputs/ is included
 ```
 
-## Resume bullet (use the numbers pipeline.py prints on your machine)
-Built a retail demand-forecasting system on 420K Walmart records (Python, statsmodels, XGBoost, Streamlit): compared 5 forecasting
-models on a 26-week time-based hold-out, reaching 3.8% store-level WAPE (27% lower error than a seasonal-naive baseline) and 1.9%
-chain-level WAPE with an ensemble of Holt-Winters and XGBoost; added a 26-week forecast with prediction intervals and an
-inventory safety-stock simulator.
